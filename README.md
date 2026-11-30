@@ -37,9 +37,9 @@ Software Engineering undergraduate focused on building full-stack web applicatio
 
 ### 🚀 Featured Work
 
-- **Channel Center Management System** — Full-stack platform built with ASP.NET Core, PostgreSQL, React, and Flutter featuring automated safety auditing and admin approval workflows.
-- **Native Android Task Manager** — Offline-first Kotlin application with Room persistence, gesture controls, and custom category theming.
-- **Real-Time Auction & Storefront Platform** — MERN-stack web and React Native mobile app powered by WebSockets for live bidding.
+- **[Gemstore Management System](https://github.com/IT24101970/gemstore_management_system.git)** — Full-stack MERN e-commerce platform and companion React Native mobile app, featuring a WebSocket-powered live auction engine with real-time bidding, countdown timers, and automatic bid validation.
+- **[Channel Center Management System](https://github.com/IT24101970/SE3090_KDY_SE_01_Assignment_1.git)** — Full-stack healthcare platform built with ASP.NET Core, PostgreSQL, React, and Flutter featuring automated safety auditing and administrative approval workflows.
+- **Hotel & Restaurant Website** — Static web application built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4 featuring an interactive menu explorer, filterable rooms and dining listings, a lightbox gallery, and native View Transitions.
 
 ---
 
